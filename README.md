@@ -10,7 +10,7 @@
 [**Open interactive 3D viewer**](cad/speaker.stl) &nbsp;·&nbsp; [Download the color viewer](https://github.com/mguddamsetty/mybeautifulspeaker/raw/refs/heads/main/cad/viewer.zip)
 <br><sub>Rotate the assembly directly on GitHub. To separate or hide parts, extract the color viewer and open <code>enclosure.html</code> in a browser.</sub>
 
-I made this largely for fun.
+I made this largely for fun because I wanted to blast Playboi Carti, Ken Carson, and Destroy Lonely's delightful music.
 
 | | Protoboard implementation | Custom PCB implementation |
 |:---|:---|:---|
